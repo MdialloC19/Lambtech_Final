@@ -1,7 +1,7 @@
 const User = require("../models/user.model"); // Importez User une seule fois
 const SMS = require("../utils/sms/sms");
 
-const { HttpError } = require("../utils/execptions");
+const HttpError = require("../utils/execptions");
 const integretyTester = require("../utils/integrity");
 const { validationResult } = require("express-validator");
 const bcrypt = require("bcryptjs");
