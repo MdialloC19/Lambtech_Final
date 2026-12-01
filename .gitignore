@@ -1,5 +1,6 @@
 # Ignore le fichier .env
 .env*
+!.env.example
 
 # Ignore le fichier .config.json
 .config.json
